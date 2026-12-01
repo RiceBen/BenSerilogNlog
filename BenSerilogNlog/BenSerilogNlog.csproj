@@ -34,11 +34,15 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="AWSSDK.CloudWatchLogs, Version=4.0.0.0, Culture=neutral, PublicKeyToken=885c28607f98e604">
-      <HintPath>packages\AWSSDK.CloudWatchLogs.4.0.107\lib\net472\AWSSDK.CloudWatchLogs.dll</HintPath>
+      <HintPath>packages\AWSSDK.CloudWatchLogs.4.1.0.3\lib\net472\AWSSDK.CloudWatchLogs.dll</HintPath>
       <Private>True</Private>
     </Reference>
     <Reference Include="AWSSDK.Core, Version=4.0.0.0, Culture=neutral, PublicKeyToken=885c28607f98e604">
-      <HintPath>packages\AWSSDK.Core.4.0.102.16\lib\net472\AWSSDK.Core.dll</HintPath>
+      <HintPath>packages\AWSSDK.Core.4.1.1.3\lib\net472\AWSSDK.Core.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="AWSSDK.Extensions.Numerics, Version=4.0.0.0, Culture=neutral, PublicKeyToken=885c28607f98e604">
+      <HintPath>packages\AWSSDK.Extensions.Numerics.4.1.0\lib\net472\AWSSDK.Extensions.Numerics.dll</HintPath>
       <Private>True</Private>
     </Reference>
     <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=10.0.0.14, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51">
@@ -95,6 +99,10 @@
       <Private>True</Private>
     </Reference>
     <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Hashing, Version=11.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51">
+      <HintPath>packages\System.IO.Hashing.11.0.0\lib\net462\System.IO.Hashing.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
     <Reference Include="System.IO.Pipelines, Version=9.0.0.8, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51">
       <HintPath>packages\System.IO.Pipelines.9.0.8\lib\net462\System.IO.Pipelines.dll</HintPath>
       <Private>True</Private>
